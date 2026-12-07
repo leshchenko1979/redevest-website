@@ -15,7 +15,8 @@ const MONO_LOGO_SVGS = ['telegram-logo-mono.svg', 'max-logo-mono.svg'];
 const LEGAL_PAGES = [
   { slug: 'events', md: 'legal/events.md' },
   { slug: 'privacy', md: 'legal/privacy.md' },
-  { slug: 'community-rules', md: 'legal/community-rules.md' }
+  { slug: 'community-rules', md: 'legal/community-rules.md' },
+  { slug: 'rent-payouts', md: 'legal/rent-payouts.md' }
 ];
 
 function buildLegalCtaBlocks(metadata) {

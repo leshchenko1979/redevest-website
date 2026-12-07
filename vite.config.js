@@ -8,7 +8,7 @@ import { renderProjectPageHtml, renderLegalPageHtml } from './vite-build-pages.j
 
 const srcDir = path.join(__dirname, 'src');
 const distDir = path.join(__dirname, 'dist');
-const SITE_BASE = 'https://rede-vest.ru';
+const SITE_BASE = 'https://redevest-club.ru';
 /** Referenced only from emitted project HTML, not imported — must be copied into dist/assets */
 const MONO_LOGO_SVGS = ['telegram-logo-mono.svg', 'max-logo-mono.svg'];
 
